@@ -12,11 +12,12 @@ import markdown
 import yaml
 from PIL import Image
 
+from .artifacts import PROPS, prop
 from .generate_arcade import arcade_gif, arcade_static
 from .generate_avatar import avatar_gif, avatar_svg, sprite_svg
 from .generate_banner import banner
 from .generate_radar import radar
-from .generate_skill_tree import skill_tree
+from .generate_skill_tree import STAGES, skill_tree
 from .generate_statistics import language_shares, metrics, statistics
 from .svg import frame, icon, label, rect, svg
 
@@ -57,9 +58,19 @@ def character_sheet(profile):
 
 
 def quest_emblem(project):
-    status = "hot" if project["status"] == "Active" else "violet"
-    body = rect(0, 0, 28, 28, "panel") + icon(project["icon"], 6, 6, 3, status)
-    return svg(28, project["name"], body, width=28)
+    emblem = project["icon"]
+    width = 70 if emblem == "robot" else 28
+    if emblem in PROPS:
+        art = prop(emblem, 3, 1.5, 1.5 if emblem == "robot" else 1)
+    else:
+        color = "hot" if project["status"] == "Active" else "violet"
+        art = icon(emblem, 6, 6, 3, color)
+    return svg(
+        38 if emblem == "robot" else 28,
+        project["name"],
+        rect(0, 0, width, 38 if emblem == "robot" else 28, "panel") + art,
+        width=width,
+    )
 
 
 def inventory(profile):
@@ -75,6 +86,12 @@ def inventory(profile):
             y + 21,
             4,
             "hot" if index % 2 else "violet",
+        )
+        body += prop(
+            ("manga", "guitar", "carabiner", "camera")[index],
+            x + 354,
+            y + 20,
+            1.5,
         )
         body += label(x + 51, y + 28, name, 13, "hot")
         body += label(x + 51, y + 53, interest, 15)
@@ -99,16 +116,12 @@ def picture(name, alt, still=None, width=880):
     return f"<picture>\n{source}  {image}\n</picture>"
 
 
-def details(title, content):
-    return f"<details>\n<summary>{title}</summary>\n\n{content}\n\n</details>"
-
-
 def readme(profile, skills, quests, stats):
-    attributes = "\n".join(
-        f"- {name} — **{level}/5**" for name, level in skills["attributes"].items()
+    attributes = "; ".join(
+        f"{name} {level}/5" for name, level in skills["attributes"].items()
     )
-    branches = "\n".join(
-        f"- **{branch['name']}** ({branch['stage'].lower()}) — "
+    branches = ". ".join(
+        f"{branch['name']} {STAGES.index(branch['stage']) + 1}/5, "
         + ", ".join(branch["technologies"])
         for branch in skills["branches"]
     )
@@ -122,33 +135,31 @@ def readme(profile, skills, quests, stats):
             if "url" in quest:
                 title = f"[{title}]({quest['url']})"
             stack = "\n\n" + " · ".join(quest["stack"]) if quest["stack"] else ""
+            emblem_width = 64 if quest["icon"] == "robot" else 22
+            emblem_alt = (
+                "Pixel robot making a move on a tic-tac-toe board"
+                if quest["icon"] == "robot"
+                else ""
+            )
             journal.append(
-                f'#### <img src="./assets/projects/{index + 1:02}.svg" width="22" alt=""> {title}\n\n'
+                f'#### <img src="./assets/projects/{index + 1:02}.svg" width="{emblem_width}" alt="{emblem_alt}"> {title}\n\n'
                 f"{quest['description']}{stack}"
             )
     journal_text = "\n\n".join(journal)
     days = stats["days"]
-    metric_text = "\n".join(
-        f"- {name} — **{count:,}**" for name, count in metrics(stats)
-    )
+    metric_text = "; ".join(f"{name}: {count:,}" for name, count in metrics(stats))
     languages = ", ".join(
         f"{name} {share:.1%}" for name, share in language_shares(stats)
     )
-    stats_readout = (
-        f"{metric_text}\n\n"
-        f"**Languages by bytes** · {languages or 'No language bytes reported'}\n\n"
-        f"{next(iter(days))} → {next(reversed(days))} (UTC). "
-        "The signed-out calendar can include anonymized contributions that GitHub displays publicly. "
-        "Commits and pull requests count GitHub-attributed activity in public repositories. "
-        "Repository and star totals cover public repositories owned by this account. "
-        "Language shares use GitHub-reported bytes in owned, public, non-fork repositories."
+    stats_caption = (
+        "Activity covers the rolling public calendar. Commit and PR counts use public "
+        "repositories, and language shares measure code bytes in owned public non-forks."
     )
     xp = profile["xp"]
     if xp["enabled"]:
-        stats_readout += (
-            f"\n\nEach calendar contribution gives 1 XP. Every "
-            f"{xp['contributions_per_level']} XP adds one level. "
-            "The level can fall as older days roll off."
+        stats_caption += (
+            f" Each calendar contribution earns 1 XP. Every {xp['contributions_per_level']} XP "
+            "adds a level."
         )
     inventory_notes = "\n".join(
         f"- **{interest}** — {note}" for _, interest, note in profile["inventory"]
@@ -160,7 +171,7 @@ def readme(profile, skills, quests, stats):
 
 # {profile["name"]}
 
-{picture("banner.svg", f"{profile['name']} at a pixel-art terminal overlooking a city at dusk.", "banner-static.svg")}
+{picture("banner.svg", f"{profile['name']} with long dark hair and glasses at a pixel-art terminal overlooking a city at dusk.", "banner-static.svg")}
 
 ## 02 · Character profile
 
@@ -174,17 +185,13 @@ def readme(profile, skills, quests, stats):
 
 ## 03 · Character attributes
 
-{picture("radar-chart.svg", "Nine draft attribute ratings shown as a radar chart and segmented skill bars.")}
+{picture("radar-chart.svg", f"Self-assessed skills. {attributes}.")}
 
-These are draft, subjective ratings. See [the editable scale](config/skills.yaml).
-
-{details("Read the attribute scores", attributes)}
+Skill ratings are self-assessed.
 
 ## 04 · Skill tree
 
-{picture("skill-tree.svg", "Five skill branches showing related technologies and stages of practice.")}
-
-{details("Read the branches and technologies", branches)}
+{picture("skill-tree.svg", f"Skill branches. {branches}.")}
 
 ## 05 · Quest journal
 
@@ -192,9 +199,9 @@ These are draft, subjective ratings. See [the editable scale](config/skills.yaml
 
 ## 06 · Player statistics
 
-{picture("statistics.svg", "GitHub dashboard with contribution history, public activity counts and language distribution.")}
+{picture("statistics.svg", f"GitHub activity {next(iter(days))} to {next(reversed(days))}. {metric_text}. Languages by bytes: {languages or 'No language bytes reported'}.")}
 
-{details("Read the numbers and counting method", stats_readout)}
+{stats_caption}
 
 ## 07 · Arcade mode
 
@@ -249,7 +256,7 @@ def validate_assets(generated):
 
 def preview(contents):
     markup = markdown.markdown(
-        contents.replace("<details>", '<details markdown="1">'),
+        contents,
         extensions=["extra", "sane_lists"],
     )
     return f"""<!doctype html>
@@ -262,7 +269,7 @@ def preview(contents):
 main{{max-width:950px;margin:24px auto;padding:24px clamp(14px,4vw,34px);background:var(--card);border:1px solid var(--rule)}}
 h1,h2{{line-height:1.25;border-bottom:1px solid var(--rule);padding-bottom:.35em}}
 h2{{margin-top:1.65em}}a{{color:var(--link)}}img{{max-width:100%;height:auto;vertical-align:middle}}
-picture{{display:block}}details{{margin:12px 0}}summary{{cursor:pointer}}
+picture{{display:block}}
 </style></head><body><main>{markup}</main></body></html>
 """
 

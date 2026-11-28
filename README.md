@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/banner-static.svg">
-  <img width="880" src="./assets/banner.svg" alt="Yahya Fergouch at a pixel-art terminal overlooking a city at dusk.">
+  <img width="880" src="./assets/banner.svg" alt="Yahya Fergouch with long dark hair and glasses at a pixel-art terminal overlooking a city at dusk.">
 </picture>
 
 ## 02 · Character profile
@@ -19,39 +19,13 @@ I’m a computer science engineering student at Polytech Grenoble, originally fr
 
 ## 03 · Character attributes
 
-<img width="880" src="./assets/radar-chart.svg" alt="Nine draft attribute ratings shown as a radar chart and segmented skill bars.">
+<img width="880" src="./assets/radar-chart.svg" alt="Self-assessed skills. Data Engineering 4/5; Programming 4/5; Machine Learning 3/5; Linux &amp; Systems 4/5; Backend Engineering 4/5; Networking 4/5; Cybersecurity 3/5; Cloud &amp; DevOps 2/5; Frontend Engineering 3/5.">
 
-These are draft, subjective ratings. See [the editable scale](config/skills.yaml).
-
-<details>
-<summary>Read the attribute scores</summary>
-
-- Data Engineering — **4/5**
-- Programming — **4/5**
-- Machine Learning — **3/5**
-- Linux & Systems — **4/5**
-- Backend Engineering — **3/5**
-- Networking — **3/5**
-- Cybersecurity — **1/5**
-- Cloud & DevOps — **2/5**
-- Frontend Engineering — **3/5**
-
-</details>
+Skill ratings are self-assessed.
 
 ## 04 · Skill tree
 
-<img width="880" src="./assets/skill-tree.svg" alt="Five skill branches showing related technologies and stages of practice.">
-
-<details>
-<summary>Read the branches and technologies</summary>
-
-- **Data Engineering** (applied) — SQL, dbt, Dagster, PostgreSQL / PostGIS
-- **Artificial Intelligence** (applied) — Python, XGBoost, Optuna
-- **Systems & Infrastructure** (applied) — Linux, Docker, Grid’5000, EnOSlib
-- **Cybersecurity** (exploring) — Network monitoring, Intrusion detection
-- **Software Engineering** (applied) — Java, Node.js, C, GitHub Actions
-
-</details>
+<img width="880" src="./assets/skill-tree.svg" alt="Skill branches. Data Engineering 4/5, SQL, dbt, Dagster, PostgreSQL / PostGIS. Artificial Intelligence 4/5, Python, XGBoost, Optuna. Systems &amp; Infrastructure 3/5, Linux, Docker, Grid’5000, EnOSlib. Cybersecurity 3/5, Network monitoring, Intrusion detection. Software Engineering 4/5, Java, Node.js, C, GitHub Actions.">
 
 ## 05 · Quest journal
 
@@ -68,6 +42,12 @@ Java 21 · JavaFX · Maven · JUnit
 Team coursework on managing the opening of a climbing gym. I help coordinate priorities, requirements and the backlog.
 
 JHipster (prototype) · Kubernetes (target) · GitLab
+
+#### <img src="./assets/projects/08.svg" width="22" alt=""> SAR · Distributed systems
+
+Team coursework implementing totally ordered multicast in a Java messaging runtime, with tests for message ordering and group membership.
+
+Java · Concurrent programming · Distributed protocols
 
 ### Completed
 
@@ -95,6 +75,48 @@ Java concurrency demos with a Swing dashboard for FIFO resource allocation, boun
 
 Java 21 · Swing · Gradle
 
+#### <img src="./assets/projects/09.svg" width="22" alt=""> [IHM · Workout tracker](https://github.com/fergouchyahya/IHM-workout-app)
+
+Designed and evaluated a workout logging interface through user research, task analysis and an interactive browser prototype.
+
+Figma · HTML · CSS · JavaScript
+
+#### <img src="./assets/projects/10.svg" width="22" alt=""> [VTSI · The Bebop Protocol](https://github.com/fergouchyahya/VTSI)
+
+Technology research on AI-assisted scraping and bot detection, presented with a Reveal.js deck and a controlled local demonstration using synthetic data.
+
+Reveal.js · Python · Node.js
+
+#### <img src="./assets/projects/11.svg" width="22" alt=""> [Nanvix · Guaranteed scheduling](https://github.com/fergouchyahya/nanvix-sched-delivery)
+
+Implemented a guaranteed-scheduling policy for the Nanvix teaching kernel and added a test program to compare how CPU time was allocated.
+
+C · Nanvix · Operating systems
+
+#### <img src="./assets/projects/12.svg" width="22" alt=""> [Telemed · Telemedicine database](https://github.com/fergouchyahya/Telemed)
+
+Relational database coursework modeling teleconsultations, prescriptions and connected medical devices.
+
+SQL · PostgreSQL · Docker Compose
+
+#### <img src="./assets/projects/13.svg" width="64" alt="Pixel robot making a move on a tic-tac-toe board"> [Projet RL · Tic-tac-toe](https://github.com/fergouchyahya/Projet-RL)
+
+Team coursework exploring how an agent learns to play tic-tac-toe using reinforcement learning and a formal model of the game.
+
+Java · Maven · B Method
+
+#### <img src="./assets/projects/14.svg" width="22" alt=""> [C memory allocator](https://github.com/fergouchyahya/Allocateur-m-moire-en-C)
+
+Implemented a small allocator with block splitting, coalescing and three placement policies.
+
+C · Memory management
+
+#### <img src="./assets/projects/15.svg" width="22" alt=""> [NDI · Carte des Talents](https://github.com/fergouchyahya/NDI)
+
+An interactive quiz that maps players’ answers to islands representing different approaches to digital sustainability.
+
+HTML · CSS · JavaScript
+
 ### Exploring
 
 #### <img src="./assets/projects/07.svg" width="22" alt=""> Intrusion Detection System
@@ -103,24 +125,9 @@ I’m interested in using network telemetry to spot unusual traffic.
 
 ## 06 · Player statistics
 
-<img width="880" src="./assets/statistics.svg" alt="GitHub dashboard with contribution history, public activity counts and language distribution.">
+<img width="880" src="./assets/statistics.svg" alt="GitHub activity 2025-11-29 to 2026-11-28. Contributions: 384; Public commits: 160; Public PRs: 14; Public repos: 13; Stars received: 4. Languages by bytes: HTML 54.6%, JavaScript 21.9%, Java 14.6%, CSS 4.6%, Other 4.3%.">
 
-<details>
-<summary>Read the numbers and counting method</summary>
-
-- Contributions — **384**
-- Public commits — **160**
-- Public PRs — **14**
-- Public repos — **13**
-- Stars received — **4**
-
-**Languages by bytes** · HTML 54.6%, JavaScript 21.9%, Java 14.6%, CSS 4.6%, Other 4.3%
-
-2025-11-29 → 2026-11-28 (UTC). The signed-out calendar can include anonymized contributions that GitHub displays publicly. Commits and pull requests count GitHub-attributed activity in public repositories. Repository and star totals cover public repositories owned by this account. Language shares use GitHub-reported bytes in owned, public, non-fork repositories.
-
-Each calendar contribution gives 1 XP. Every 100 XP adds one level. The level can fall as older days roll off.
-
-</details>
+Activity covers the rolling public calendar. Commit and PR counts use public repositories, and language shares measure code bytes in owned public non-forks. Each calendar contribution earns 1 XP. Every 100 XP adds a level.
 
 ## 07 · Arcade mode
 

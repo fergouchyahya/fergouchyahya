@@ -1,22 +1,22 @@
-# Draft editorial assessments for Yahya to review. Each value is on a 0–5 scale.
+# Self-assessed skill levels. Each value is on a 0–5 scale.
 # 0 unassessed · 1 exploring · 2 coursework · 3 applied · 4 repeated practice · 5 deep practice
 attributes:
   Data Engineering: 4
   Programming: 4
   Machine Learning: 3
   Linux & Systems: 4
-  Backend Engineering: 3
-  Networking: 3
-  Cybersecurity: 1
+  Backend Engineering: 4
+  Networking: 4
+  Cybersecurity: 3
   Cloud & DevOps: 2
   Frontend Engineering: 3
 branches:
   - name: Data Engineering
-    stage: Applied
+    stage: Repeated practice
     icon: database
     technologies: [SQL, dbt, Dagster, "PostgreSQL / PostGIS"]
   - name: Artificial Intelligence
-    stage: Applied
+    stage: Repeated practice
     icon: model
     technologies: [Python, XGBoost, Optuna]
   - name: Systems & Infrastructure
@@ -24,10 +24,10 @@ branches:
     icon: server
     technologies: [Linux, Docker, "Grid’5000", EnOSlib]
   - name: Cybersecurity
-    stage: Exploring
+    stage: Applied
     icon: shield
     technologies: ["Network monitoring", "Intrusion detection"]
   - name: Software Engineering
-    stage: Applied
+    stage: Repeated practice
     icon: code
     technologies: [Java, Node.js, C, GitHub Actions]

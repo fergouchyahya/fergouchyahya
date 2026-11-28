@@ -14,5 +14,8 @@ text{font-family:'DejaVu Sans Mono',Consolas,monospace}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect x="0" y="0" width="28" height="28" class="panel" /><rect x="6" y="6" width="3" height="3" class="hot" /><rect x="9" y="6" width="3" height="3" class="hot" /><rect x="12" y="6" width="3" height="3" class="hot" /><rect x="15" y="6" width="3" height="3" class="hot" /><rect x="18" y="6" width="3" height="3" class="hot" /><rect x="6" y="9" width="3" height="3" class="hot" /><rect x="9" y="9" width="3" height="3" class="hot" /><rect x="18" y="9" width="3" height="3" class="hot" /><rect x="6" y="12" width="3" height="3" class="hot" /><rect x="9" y="12" width="3" height="3" class="hot" /><rect x="12" y="12" width="3" height="3" class="hot" /><rect x="15" y="12" width="3" height="3" class="hot" /><rect x="18" y="12" width="3" height="3" class="hot" /><rect x="6" y="15" width="3" height="3" class="hot" /><rect x="9" y="15" width="3" height="3" class="hot" /><rect x="18" y="15" width="3" height="3" class="hot" /><rect x="6" y="18" width="3" height="3" class="hot" /><rect x="9" y="18" width="3" height="3" class="hot" /><rect x="12" y="18" width="3" height="3" class="hot" /><rect x="15" y="18" width="3" height="3" class="hot" /><rect x="18" y="18" width="3" height="3" class="hot" />
+<rect x="0" y="0" width="28" height="28" class="panel" /><g transform="translate(3 1.5) rotate(0) scale(1)" shape-rendering="crispEdges">
+<path fill="#221c2b" d="M8 1h10v3h4v13h-2v4h-4v3H6v-3H2V9h2V5h4z"/>
+<path fill="#be8198" d="M9 3h8v3h3v10h-2v4h-4v2H7v-3H4V10h2V6h3zM9 7v3H7v7h2v2h4v-2h3v-3h1V8h-3V7z" fill-rule="evenodd"/>
+<path fill="#ead8c2" d="M16 8h3v8h-3zM13 17h4v3h-4z"/></g>
 </svg>

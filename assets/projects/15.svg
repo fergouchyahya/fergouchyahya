@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28" role="img" aria-labelledby="title">
+<title id="title">NDI · Carte des Talents</title>
+<style>
+.bg{fill:#14111b}.panel{fill:#211b2c}.line{stroke:#594761}.grid{stroke:#4b3c56}
+.ink{fill:#f8ecdd}.dim{fill:#c8b5cb}.hot{fill:#ff859b}.violet{fill:#c6a9ee}
+.h0{fill:#282130}.h1{fill:#603d68}.h2{fill:#945580}.h3{fill:#cb697f}.h4{fill:#ffa1a7}
+.hotstroke{stroke:#ff859b}.violetstroke{stroke:#c6a9ee}.area{fill:#9a67b8;fill-opacity:.33}
+text{font-family:'DejaVu Sans Mono',Consolas,monospace}
+@media(prefers-color-scheme:light){
+.bg{fill:#f8efe7}.panel{fill:#efe1e8}.line{stroke:#ad8fae}.grid{stroke:#b59fba}
+.ink{fill:#271830}.dim{fill:#58415d}.hot{fill:#a32449}.violet{fill:#683c83}
+.h0{fill:#eadfe8}.h1{fill:#c3a5d0}.h2{fill:#a477b3}.h3{fill:#a44473}.h4{fill:#a0264d}
+.hotstroke{stroke:#a32449}.violetstroke{stroke:#683c83}.area{fill:#a66db9;fill-opacity:.25}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="0" width="28" height="28" class="panel" /><rect x="9" y="6" width="3" height="3" class="violet" /><rect x="12" y="6" width="3" height="3" class="violet" /><rect x="15" y="6" width="3" height="3" class="violet" /><rect x="6" y="9" width="3" height="3" class="violet" /><rect x="9" y="9" width="3" height="3" class="violet" /><rect x="15" y="9" width="3" height="3" class="violet" /><rect x="18" y="9" width="3" height="3" class="violet" /><rect x="6" y="12" width="3" height="3" class="violet" /><rect x="12" y="12" width="3" height="3" class="violet" /><rect x="18" y="12" width="3" height="3" class="violet" /><rect x="6" y="15" width="3" height="3" class="violet" /><rect x="9" y="15" width="3" height="3" class="violet" /><rect x="12" y="15" width="3" height="3" class="violet" /><rect x="15" y="15" width="3" height="3" class="violet" /><rect x="18" y="15" width="3" height="3" class="violet" /><rect x="6" y="18" width="3" height="3" class="violet" /><rect x="18" y="18" width="3" height="3" class="violet" />
+</svg>

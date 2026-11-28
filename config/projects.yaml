@@ -2,12 +2,12 @@
   status: Active
   description: A two-person JavaFX adventure game. My work includes the game session, combat recovery and a playable demo arena.
   stack: [Java 21, JavaFX, Maven, JUnit]
-  icon: compass
+  icon: manga
 - name: ECOM
   status: Active
   description: Team coursework on managing the opening of a climbing gym. I help coordinate priorities, requirements and the backlog.
   stack: ["JHipster (prototype)", "Kubernetes (target)", GitLab]
-  icon: server
+  icon: carabiner
 - name: CSTB · National building inventory
   status: Completed
   description: Engineering internship building geospatial data pipelines and a classification workflow for a national office-building inventory.
@@ -35,3 +35,50 @@
   description: I’m interested in using network telemetry to spot unusual traffic.
   stack: []
   icon: shield
+- name: SAR · Distributed systems
+  status: Active
+  description: Team coursework implementing totally ordered multicast in a Java messaging runtime, with tests for message ordering and group membership.
+  stack: [Java, Concurrent programming, Distributed protocols]
+  icon: server
+- name: IHM · Workout tracker
+  status: Completed
+  description: Designed and evaluated a workout logging interface through user research, task analysis and an interactive browser prototype.
+  stack: [Figma, HTML, CSS, JavaScript]
+  url: https://github.com/fergouchyahya/IHM-workout-app
+  icon: weights
+- name: VTSI · The Bebop Protocol
+  status: Completed
+  description: Technology research on AI-assisted scraping and bot detection, presented with a Reveal.js deck and a controlled local demonstration using synthetic data.
+  stack: [Reveal.js, Python, Node.js]
+  url: https://github.com/fergouchyahya/VTSI
+  icon: camera
+- name: Nanvix · Guaranteed scheduling
+  status: Completed
+  description: Implemented a guaranteed-scheduling policy for the Nanvix teaching kernel and added a test program to compare how CPU time was allocated.
+  stack: [C, Nanvix, Operating systems]
+  url: https://github.com/fergouchyahya/nanvix-sched-delivery
+  icon: terminal
+- name: Telemed · Telemedicine database
+  status: Completed
+  description: Relational database coursework modeling teleconsultations, prescriptions and connected medical devices.
+  stack: [SQL, PostgreSQL, Docker Compose]
+  url: https://github.com/fergouchyahya/Telemed
+  icon: monitor
+- name: Projet RL · Tic-tac-toe
+  status: Completed
+  description: Team coursework exploring how an agent learns to play tic-tac-toe using reinforcement learning and a formal model of the game.
+  stack: [Java, Maven, B Method]
+  url: https://github.com/fergouchyahya/Projet-RL
+  icon: robot
+- name: C memory allocator
+  status: Completed
+  description: Implemented a small allocator with block splitting, coalescing and three placement policies.
+  stack: [C, Memory management]
+  url: https://github.com/fergouchyahya/Allocateur-m-moire-en-C
+  icon: code
+- name: NDI · Carte des Talents
+  status: Completed
+  description: An interactive quiz that maps players’ answers to islands representing different approaches to digital sustainability.
+  stack: [HTML, CSS, JavaScript]
+  url: https://github.com/fergouchyahya/NDI
+  icon: gamepad

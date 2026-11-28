@@ -54,7 +54,14 @@ def skill_tree(branches):
             body += pixel_icon(glyph, x, y + 35, 2, tone)
             body += label(x + 15, y + 45, technology, 14, "dim")
             x += 30 + round(8.5 * len(technology))
-        body += label(815, y + 22, stage.upper(), 13, tone, 'text-anchor="end"')
+        body += label(
+            815,
+            y + 22,
+            f"{completed}/5 · {stage.upper()}",
+            13,
+            tone,
+            'text-anchor="end"',
+        )
         for point in range(5):
             color = tone if point < completed else "bg"
             body += rect(739 + 16 * point, y + 34, 12, 8, color)

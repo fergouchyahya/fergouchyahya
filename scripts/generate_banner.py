@@ -3,6 +3,7 @@
 import random
 from html import escape
 
+from .artifacts import prop
 from .generate_avatar import sprite_svg
 from .svg import svg
 
@@ -92,7 +93,12 @@ def banner(profile, animated=True):
   <rect x="650" y="217" width="165" height="25" fill="#211728" stroke="#a26483"/>
   <path d="M635 229l17-12h161l16 12-16 13H652Z" fill="#5a375b"/>
   <path d="M647 230h170m-154 7h138" stroke="#ae6c93"/>
+  {prop("sword", 800, 118, 3.15, 16)}
   {sprite_svg(668, 85, 5.4)}
+  {prop("carabiner", 548, 220, 0.9, 14)}
+  {prop("guitar", 582, 192, 2.65, 10)}
+  {prop("camera", 631, 239, 1.5)}
+  {prop("manga", 803, 247, 1.2, -10)}
   <rect width="880" height="320" fill="url(#scan)"/>
   <g fill="#e9c9cf" font-size="12" letter-spacing="2">
     <text x="30" y="28">PROFILE TERMINAL</text>

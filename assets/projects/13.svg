@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="38" viewBox="0 0 70 38" role="img" aria-labelledby="title">
+<title id="title">Projet RL · Tic-tac-toe</title>
+<style>
+.bg{fill:#14111b}.panel{fill:#211b2c}.line{stroke:#594761}.grid{stroke:#4b3c56}
+.ink{fill:#f8ecdd}.dim{fill:#c8b5cb}.hot{fill:#ff859b}.violet{fill:#c6a9ee}
+.h0{fill:#282130}.h1{fill:#603d68}.h2{fill:#945580}.h3{fill:#cb697f}.h4{fill:#ffa1a7}
+.hotstroke{stroke:#ff859b}.violetstroke{stroke:#c6a9ee}.area{fill:#9a67b8;fill-opacity:.33}
+text{font-family:'DejaVu Sans Mono',Consolas,monospace}
+@media(prefers-color-scheme:light){
+.bg{fill:#f8efe7}.panel{fill:#efe1e8}.line{stroke:#ad8fae}.grid{stroke:#b59fba}
+.ink{fill:#271830}.dim{fill:#58415d}.hot{fill:#a32449}.violet{fill:#683c83}
+.h0{fill:#eadfe8}.h1{fill:#c3a5d0}.h2{fill:#a477b3}.h3{fill:#a44473}.h4{fill:#a0264d}
+.hotstroke{stroke:#a32449}.violetstroke{stroke:#683c83}.area{fill:#a66db9;fill-opacity:.25}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="0" width="70" height="38" class="panel" /><g transform="translate(3 1.5) rotate(0) scale(1.5)" shape-rendering="crispEdges">
+<path fill="#715680" d="M2 8h15v3h2v9h-3v4H4v-4H1v-9h1z"/>
+<path fill="#cbb4d9" d="M4 9h11v9H4zM9 5h2v4H9zM6 19h8v3H6z"/>
+<path fill="#ec899e" d="M8 3h4v3H8z"/>
+<path fill="#362c45" d="M6 12h2v2H6zM11 12h2v2h-2zM8 15h3v1H8z"/>
+<path fill="#cbb4d9" d="M17 15h4v-2h3v2h-2v2h-5z"/>
+<path fill="#382c47" stroke="#b194be" d="M24.5 4.5h18v18h-18zM30.5 5v17m6-17v17M25 10.5h17m-17 6h17"/>
+<path fill="none" stroke="#ef8da3" d="m26 6 3 3m0-3-3 3m6 6 3-3m-3 0 3 3m3 3 3 3m0-3-3 3"/>
+<path fill="#d9c8e1" fill-rule="evenodd" d="M38 6h3v3h-3zM39 7v1h1V7zM26 18h3v3h-3zM27 19v1h1v-1z"/></g>
+</svg>

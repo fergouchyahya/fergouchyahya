@@ -62,7 +62,7 @@ def radar(attributes):
         x, y = point(angle, level)
         body += rect(round(x) - 3, round(y) - 3, 6, 6, "hot")
 
-    body += label(374, 93, "DRAFT ASSESSMENT / 0–5", 15, "violet")
+    body += label(374, 93, "SELF-ASSESSMENT / 0–5", 15, "violet")
     for index, (name, level) in enumerate(attributes.items()):
         y = 121 + index * 29
         body += label(374, y + 12, f"{index + 1:02}", 15, "dim")
@@ -75,7 +75,7 @@ def radar(attributes):
         body += "</g>" + label(795, y + 13, f"{level}/5", 16, "dim")
     return svg(
         height,
-        "Character attributes, subjective draft ratings from zero to five.",
+        "Character attributes, self-assessed levels from zero to five.",
         body,
         style=STYLE,
     )
