@@ -1,0 +1,37 @@
+name: Refresh contribution arcade
+
+on:
+  schedule:
+    - cron: "43 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-profile-assets
+  cancel-in-progress: false
+
+jobs:
+  arcade:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: astral-sh/setup-uv@37802adc94f370d6bfd71619e3f0bf239e1f3b78 # v7
+        with:
+          version: "0.12.10"
+          enable-cache: false
+      - name: Render the latest contribution calendar
+        run: |
+          uv run --locked python -m scripts.fetch_github_stats --calendar-only
+          uv run --locked python -m scripts.generate_profile --arcade-only
+      - name: Publish changes
+        run: |
+          git add assets/calendar.json assets/contribution-snake.gif assets/contribution-snake-static.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh contribution Snake'
+          git push

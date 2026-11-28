@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="122" viewBox="0 0 880 122" role="img" aria-labelledby="title">
+<title id="title">Session saved. End of transmission.</title>
+<style>
+.bg{fill:#14111b}.panel{fill:#211b2c}.line{stroke:#594761}.grid{stroke:#4b3c56}
+.ink{fill:#f8ecdd}.dim{fill:#c8b5cb}.hot{fill:#ff859b}.violet{fill:#c6a9ee}
+.h0{fill:#282130}.h1{fill:#603d68}.h2{fill:#945580}.h3{fill:#cb697f}.h4{fill:#ffa1a7}
+.hotstroke{stroke:#ff859b}.violetstroke{stroke:#c6a9ee}.area{fill:#9a67b8;fill-opacity:.33}
+text{font-family:'DejaVu Sans Mono',Consolas,monospace}
+@media(prefers-color-scheme:light){
+.bg{fill:#f8efe7}.panel{fill:#efe1e8}.line{stroke:#ad8fae}.grid{stroke:#b59fba}
+.ink{fill:#271830}.dim{fill:#58415d}.hot{fill:#a32449}.violet{fill:#683c83}
+.h0{fill:#eadfe8}.h1{fill:#c3a5d0}.h2{fill:#a477b3}.h3{fill:#a44473}.h4{fill:#a0264d}
+.hotstroke{stroke:#a32449}.violetstroke{stroke:#683c83}.area{fill:#a66db9;fill-opacity:.25}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="0" y="0" width="880" height="122" class="bg" /><rect x="8.5" y="8.5" width="863" height="105" class="line" fill="none"/><rect x="25" y="23" width="35" height="25" class="panel" /><text x="31" y="41" font-size="18" class="hot" >09</text>
+<text x="75" y="43" font-size="23" class="ink" font-weight="bold">Communication channels</text>
+<path d="M25 61H855" class="line"/><path d="M8.5 23V8.5H23M857 8.5h14.5V23" class="hotstroke" fill="none" stroke-width="2"/><rect x="28" y="82" width="4" height="4" class="hot" /><rect x="32" y="82" width="4" height="4" class="hot" /><rect x="36" y="82" width="4" height="4" class="hot" /><rect x="40" y="82" width="4" height="4" class="hot" /><rect x="44" y="82" width="4" height="4" class="hot" /><rect x="28" y="86" width="4" height="4" class="hot" /><rect x="36" y="86" width="4" height="4" class="hot" /><rect x="44" y="86" width="4" height="4" class="hot" /><rect x="28" y="90" width="4" height="4" class="hot" /><rect x="40" y="90" width="4" height="4" class="hot" /><rect x="44" y="90" width="4" height="4" class="hot" /><rect x="28" y="94" width="4" height="4" class="hot" /><rect x="36" y="94" width="4" height="4" class="hot" /><rect x="44" y="94" width="4" height="4" class="hot" /><rect x="28" y="98" width="4" height="4" class="hot" /><rect x="32" y="98" width="4" height="4" class="hot" /><rect x="36" y="98" width="4" height="4" class="hot" /><rect x="40" y="98" width="4" height="4" class="hot" /><rect x="44" y="98" width="4" height="4" class="hot" /><text x="63" y="99" font-size="19" class="violet" >Session saved.</text>
+<text x="836" y="99" font-size="14" class="dim" text-anchor="end">END OF TRANSMISSION</text>
+
+</svg>

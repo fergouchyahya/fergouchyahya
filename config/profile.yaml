@@ -1,0 +1,29 @@
+name: Yahya Fergouch
+github: fergouchyahya
+class: Computer Science Engineer in training
+specialization: Systems & Networks
+education: Polytech Grenoble
+origin: Morocco
+base: France
+terminal: "load profile --systems --networks"
+intro: >-
+  I’m a computer science engineering student at Polytech Grenoble, originally
+  from Morocco and now based in France. I like tracing a problem through the
+  whole system, from a record that won’t join to the service that has to stay
+  up when another one fails.
+interests:
+  - Data Engineering
+  - AI
+  - Distributed Systems
+  - Cybersecurity
+  - Software Engineering
+inventory:
+  - [BOOKS, "Philosophy, literature and sociology", "I like books that make me rethink something I’d taken for granted."]
+  - [TAPES, "Jazz, Gnawa and lyrical rap", "The soundtrack can go from a guembri bassline to a jazz break or a verse worth replaying."]
+  - [TRAINING, "Powerlifting and running", "Heavy sets and long runs clear my head in different ways."]
+  - [AFTER HOURS, "Anime and gaming", "Give me a late-night anime or a game with a world worth getting lost in."]
+links:
+  GitHub: https://github.com/fergouchyahya
+xp:
+  enabled: true
+  contributions_per_level: 100
