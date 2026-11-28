@@ -187,8 +187,6 @@ def readme(profile, skills, quests, stats):
 
 {picture("radar-chart.svg", f"Self-assessed skills. {attributes}.")}
 
-Skill ratings are self-assessed.
-
 ## 04 · Skill tree
 
 {picture("skill-tree.svg", f"Skill branches. {branches}.")}

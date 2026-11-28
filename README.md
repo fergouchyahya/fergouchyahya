@@ -21,8 +21,6 @@ I’m a computer science engineering student at Polytech Grenoble, originally fr
 
 <img width="880" src="./assets/radar-chart.svg" alt="Self-assessed skills. Data Engineering 4/5; Programming 4/5; Machine Learning 3/5; Linux &amp; Systems 4/5; Backend Engineering 4/5; Networking 4/5; Cybersecurity 3/5; Cloud &amp; DevOps 2/5; Frontend Engineering 3/5.">
 
-Skill ratings are self-assessed.
-
 ## 04 · Skill tree
 
 <img width="880" src="./assets/skill-tree.svg" alt="Skill branches. Data Engineering 4/5, SQL, dbt, Dagster, PostgreSQL / PostGIS. Artificial Intelligence 4/5, Python, XGBoost, Optuna. Systems &amp; Infrastructure 3/5, Linux, Docker, Grid’5000, EnOSlib. Cybersecurity 3/5, Network monitoring, Intrusion detection. Software Engineering 4/5, Java, Node.js, C, GitHub Actions.">
