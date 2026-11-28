@@ -21,7 +21,7 @@ I’m a computer science engineering student at Polytech Grenoble, originally fr
 
 <img width="880" src="./assets/radar-chart.svg" alt="Nine draft attribute ratings shown as a radar chart and segmented skill bars.">
 
-These are draft, subjective ratings. See [the editable scale](config/skills.yaml).
+See [the editable scale](config/skills.yaml).
 
 <details>
 <summary>Read the attribute scores</summary>
