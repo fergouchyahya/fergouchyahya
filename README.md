@@ -123,7 +123,7 @@ I’m interested in using network telemetry to spot unusual traffic.
 
 ## 06 · Player statistics
 
-<img width="880" src="./assets/statistics.svg" alt="GitHub activity 2025-11-29 to 2026-11-28. Contributions: 384; Public commits: 160; Public PRs: 14; Public repos: 13; Stars received: 4. Languages by bytes: HTML 54.6%, JavaScript 21.9%, Java 14.6%, CSS 4.6%, Other 4.3%.">
+<img width="880" src="./assets/statistics.svg" alt="GitHub activity 2025-11-30 to 2026-11-29. Contributions: 388; Public commits: 164; Public PRs: 14; Public repos: 13; Stars received: 4. Languages by bytes: HTML 53.6%, JavaScript 21.5%, Java 14.3%, CSS 4.6%, Other 6.1%.">
 
 Activity covers the rolling public calendar. Commit and PR counts use public repositories, and language shares measure code bytes in owned public non-forks. Each calendar contribution earns 1 XP. Every 100 XP adds a level.
 
